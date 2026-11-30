@@ -77,15 +77,17 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Mohammed Izhan — Full-Stack Engineer & AI Builder" },
-      { name: "description", content: "Portfolio of Mohammed Izhan I — full-stack developer, AI/ML enthusiast, and national hackathon finalist building products with React, Node, Python and Spring Boot." },
+      { title: "Mohammed Izhan — Full-Stack Engineer & AI Builder | VIT Vellore" },
+      { name: "description", content: "Portfolio of Mohammed Izhan, Integrated M.Tech Software Engineering student at VIT Vellore. Full-stack developer, AI/ML builder and national hackathon finalist." },
       { name: "author", content: "Mohammed Izhan I" },
       { property: "og:title", content: "Mohammed Izhan — Full-Stack Engineer & AI Builder" },
       { property: "og:description", content: "Full-stack developer crafting performant web apps, AI-driven systems, and award-winning hackathon projects." },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: "https://izhan.in/" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
+      { rel: "canonical", href: "https://izhan.in/" },
       { rel: "icon", href: "/favicon.png", type: "image/png" },
       { rel: "shortcut icon", href: "/favicon.ico" },
       { rel: "apple-touch-icon", href: "/favicon.png" },
@@ -93,6 +95,28 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" },
       { rel: "stylesheet", href: appCss },
+    ],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Person",
+          name: "Mohammed Izhan",
+          url: "https://izhan.in",
+          jobTitle: "Software Engineer",
+          description:
+            "Final-year Integrated M.Tech Software Engineering student at VIT Vellore, building full-stack and AI-driven applications.",
+          alumniOf: {
+            "@type": "CollegeOrUniversity",
+            name: "Vellore Institute of Technology",
+          },
+          sameAs: [
+            "https://www.linkedin.com/in/mohammedizhan/",
+            "https://github.com/IzhanRuaif",
+          ],
+        }),
+      },
     ],
   }),
   shellComponent: RootShell,
