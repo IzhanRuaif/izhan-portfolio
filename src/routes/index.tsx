@@ -289,7 +289,7 @@ const TIMELINE = [
     ],
   },
   {
-    period: "Jun 2025 – Sept 2025",
+    period: "Jun 2025 – Nov 2025",
     role: "Web Developer Intern",
     organization: "Infyzen Software & IT Solutions",
     location: "Remote",
