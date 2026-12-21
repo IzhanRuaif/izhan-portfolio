@@ -38,7 +38,7 @@ export const Route = createFileRoute("/")({
 const GITHUB_URL = "https://github.com/IzhanRuaif";
 const LINKEDIN_URL = "https://www.linkedin.com/in/mohammedizhan/";
 const EMAIL = "izhanmohammed08@gmail.com";
-const RESUME_URL = "https://drive.google.com/file/d/1RhI8KBop2h4t4-ILZaSYohZ0loB53SEN/view?usp=sharing";
+const RESUME_URL = "https://drive.google.com/file/d/13mGVWe7K8_1Q_cBALyGzccOdQIN9eWNG/view?usp=sharing";
 
 const ROTATING_TITLES = [
   "Full-Stack Engineer",
