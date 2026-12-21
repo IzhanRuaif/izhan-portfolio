@@ -11,11 +11,15 @@ My portfolio brings together the software I’ve built, the problems I’ve work
 
 ## Explore the work
 
-| Area | Featured projects |
+[Browse the project gallery](https://izhan.in/#projects) or open the source repositories and client sites below.
+
+| Area | Projects |
 | --- | --- |
-| Machine learning | [Lung CT subtype classification](https://github.com/IzhanRuaif/Automated-Lung-Cancer-Subtype-Classification) and Mindora |
-| Web applications | FamCare, OSSVVEL Tiles and Wholesale Abaya Hijabs |
-| Cloud security | Deception-Driven Cloud Auditing |
+| AI & data | [CreatorFlow AI](https://github.com/IzhanRuaif/CreatorFlow-AI), [Pneumocast](https://github.com/IzhanRuaif/Automated-Lung-Cancer-Subtype-Classification), [Flam AI Research Audit](https://github.com/IzhanRuaif/flam-ai-internship-assignment), [Crime Vision](https://github.com/IzhanRuaif/Crime-Vision-Real-Time-Crime-Prediction-and-Hotspot-Visualization-System), [YOLOv8 Object Detection](https://github.com/IzhanRuaif/YOLOv8-Object-Detection), [Rainfall Prediction](https://github.com/IzhanRuaif/Rainfall-Prediction-Using-ML), [Mindora](https://github.com/IzhanRuaif/Mindora) |
+| Frontend | [Adaptive Layout Engine](https://github.com/IzhanRuaif/flam-adaptive-layout-engine), [Adaptive Traffic Signals](https://github.com/IzhanRuaif/Smart-Real-Time-Adaptive-Traffic-Signal), [Glassify](https://github.com/IzhanRuaif/Glassify), [Developer Portfolio](https://github.com/IzhanRuaif/izhan-portfolio) |
+| Security | [Deception-Driven Cloud Auditing](https://github.com/IzhanRuaif/Deception-Driven-Cloud-Auditing), [ThreatSafe](https://github.com/IzhanRuaif/Ransomware) |
+| Full stack | [FamCare](https://github.com/IzhanRuaif/FamCare), [FestFusion](https://github.com/IzhanRuaif/FestFusion), [SportsFiesta](https://github.com/IzhanRuaif/SportsFiesta) |
+| Client | [OSSVVEL Tiles](https://ossvveltiles.com/), [Wholesale Abaya Hijabs](https://wholesaleabayahijabs.in/) |
 
 ## How the page fits together
 
