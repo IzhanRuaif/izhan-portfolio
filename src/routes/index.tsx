@@ -8,6 +8,17 @@ import {
   ArrowRight,
   ExternalLink,
   ChevronDown,
+  CalendarDays,
+  ChartNoAxesCombined,
+  CloudRain,
+  Glasses,
+  HeartPulse,
+  PanelsTopLeft,
+  ScanEye,
+  ScanLine,
+  ShieldCheck,
+  ShoppingBag,
+  TrafficCone,
   Terminal,
   Cpu,
   Layers,
@@ -68,134 +79,188 @@ const SKILLS_LIST = [
 
 const PROJECTS = [
   {
-    id: 1,
-    name: "Automated Lung Cancer Subtype Classification",
-    category: ["security", "fullstack"],
-    tag: "College Capstone Project",
+    name: "CreatorFlow AI",
+    icon: Sparkles,
+    categories: ["AI", "Full stack"],
+    tag: "Document search",
     description:
-      "Academic AI clinical decision-support PACS workstation for histopathological subtype classification from thoracic CT scans. Implements ResNet with CBAM Attention mechanisms (94.8% accuracy), Grad-CAM visual heatmaps, FastAPI async backend, and automated radiological PDF reports.",
-    stack: ["PyTorch", "FastAPI", "React", "TypeScript", "CBAM / CNN", "Grad-CAM", "Docker"],
-    link: "https://automated-lung-cancer-subtype-class.vercel.app/",
+      "Search across PDFs, check each answer against its source page and turn the findings into a draft. The browser demo includes four sample documents.",
+    stack: ["React", "FastAPI", "PostgreSQL", "Gemini", "FAISS"],
+    github: "https://github.com/IzhanRuaif/CreatorFlow-AI",
+    demo: "https://izhanruaif.github.io/CreatorFlow-AI/",
+  },
+  {
+    name: "Adaptive Layout Engine",
+    icon: PanelsTopLeft,
+    categories: ["Frontend"],
+    tag: "Responsive design",
+    description:
+      "Resize a layout across five screen sizes and compare DOM and Canvas previews. A constraint solver positions elements as the available space changes.",
+    stack: ["TypeScript", "React", "Canvas", "Vitest"],
+    github: "https://github.com/IzhanRuaif/flam-adaptive-layout-engine",
+    demo: "https://izhanruaif.github.io/flam-adaptive-layout-engine/",
+  },
+  {
+    name: "Pneumocast",
+    icon: ScanLine,
+    categories: ["AI", "Full stack"],
+    tag: "Lung CT classification",
+    description:
+      "Compare ResNet-18 with and without CBAM attention for lung cancer subtype classification. Grad-CAM overlays show which CT regions influenced each prediction.",
+    stack: ["PyTorch", "Grad-CAM", "FastAPI", "React"],
     github: "https://github.com/IzhanRuaif/Automated-Lung-Cancer-Subtype-Classification",
-    mockupType: "medical",
+    demo: "https://automated-lung-cancer-subtype-class.vercel.app",
   },
   {
-    id: 2,
-    name: "OSSVVEL Tiles",
-    category: "client",
-    tag: "Live Client Work",
-    description:
-      "Live 8-page business website & digital product showcase for OSSVVEL Tiles. Built mobile-first with 40% faster load time via code-splitting, boosting client lead inquiries with on-page SEO.",
-    stack: ["React", "TypeScript", "Vite", "Tailwind CSS", "SEO"],
-    link: "https://ossvveltiles.com/",
-    mockupType: "client-showcase",
-  },
-  {
-    id: 3,
-    name: "Wholesale Abaya Hijabs",
-    category: "client",
-    tag: "Live Internship Work",
-    description:
-      "Live B2B e-commerce platform built during Infyzen internship. Engineered reusable modular UI components that reduced API response handling time by 30% with seamless REST integration.",
-    stack: ["React", "TypeScript", "Tailwind CSS", "REST APIs"],
-    link: "https://wholesaleabayahijabs.in/",
-    mockupType: "ecommerce",
-  },
-  {
-    id: 4,
     name: "Deception-Driven Cloud Auditing",
-    category: "security",
-    tag: "AI Security Research",
+    icon: Shield,
+    categories: ["Security", "AI"],
+    tag: "Cloud security",
     description:
-      "Honey-token deception traps combined with Machine Learning models trained on 10k+ cloud audit logs, achieving 92% unauthorized access detection in cloud environments.",
-    stack: ["Python", "Flask", "Scikit-Learn", "AWS EC2", "Docker"],
-    link: "https://github.com/IzhanRuaif/Deception-Driven-Cloud-Auditing",
+      "Track access to decoy files in a Flask dashboard. Compare Random Forest and Isolation Forest scores against a trail of over 10,000 audit records.",
+    stack: ["Python", "Flask", "scikit-learn"],
     github: "https://github.com/IzhanRuaif/Deception-Driven-Cloud-Auditing",
-    mockupType: "security",
   },
   {
-    id: 5,
-    name: "FamCare — Family Health Platform",
-    category: "fullstack",
-    tag: "Patented Innovation",
+    name: "FamCare",
+    icon: HeartPulse,
+    categories: ["Full stack"],
+    tag: "Family well-being",
     description:
-      "Patented family healthcare management platform featuring 5 core modules, role-based Spring Security, medical records vault, and 8 normalized PostgreSQL relational schemas.",
-    stack: ["Java", "Spring Boot", "PostgreSQL", "Thymeleaf", "HTML/CSS/JS"],
-    link: "https://github.com/IzhanRuaif/FamCare",
+      "Record moods and journal entries, then review trends over time. Separate views for families and doctors support follow-up conversations.",
+    stack: ["Java", "Spring Boot", "PostgreSQL", "Thymeleaf"],
     github: "https://github.com/IzhanRuaif/FamCare",
-    mockupType: "patented",
   },
   {
-    id: 6,
-    name: "Mindora — Empathetic Mental Health",
-    category: "security",
-    tag: "AI & LLM Pipeline",
+    name: "OSSVVEL Tiles",
+    icon: Layers,
+    categories: ["Client", "Frontend"],
+    tag: "Client website",
     description:
-      "AI-driven mental-health support platform delivering empathetic counseling interactions powered by the Gemini API, protected by Supabase authentication and encrypted user data stores.",
-    stack: ["Flask", "Supabase", "Gemini API", "Python", "Tailwind"],
-    link: "https://github.com/IzhanRuaif/Mindora",
-    github: "https://github.com/IzhanRuaif/Mindora",
-    mockupType: "ai-llm",
+      "Browse a tile supplier’s collections and send an enquiry from a mobile-first, eight-page site. Route-level code splitting keeps the initial load small.",
+    stack: ["React", "TypeScript", "Vite", "Tailwind CSS"],
+    site: "https://ossvveltiles.com/",
   },
   {
-    id: 7,
-    name: "ThreatSafe — Ransomware Detection",
-    category: "security",
-    tag: "Cybersecurity Engine",
+    name: "Flam AI Research Audit",
+    icon: ChartNoAxesCombined,
+    categories: ["AI"],
+    tag: "LLM benchmarks",
     description:
-      "Real-time ransomware threat analysis system monitoring directory trees, simulating zero-day attacks, and triggering automated quarantine protocols before encryption cascades.",
-    stack: ["Python", "Machine Learning", "System Architecture", "Security"],
-    link: "https://github.com/IzhanRuaif/Ransomware",
-    github: "https://github.com/IzhanRuaif/Ransomware",
-    mockupType: "cybersecurity",
+      "Compare token costs across 1,000 parallel sentences and test how batch size affects GPU throughput. With long prompts, throughput peaked at batch 24.",
+    stack: ["Python", "Hugging Face", "Tokenization", "KV cache"],
+    github: "https://github.com/IzhanRuaif/flam-ai-internship-assignment",
   },
   {
-    id: 8,
-    name: "FestFusion — College Event Platform",
-    category: "fullstack",
-    tag: "Campus Platform",
+    name: "Crime Vision",
+    icon: MapPin,
+    categories: ["AI", "Full stack"],
+    tag: "Geospatial analysis",
     description:
-      "End-to-end full-stack college event management suite supporting event creation, student registration, real-time schedule tracking, and centralized participant dashboards.",
-    stack: ["MongoDB", "Express.js", "React.js", "Node.js", "Tailwind CSS"],
-    link: "https://github.com/IzhanRuaif/FestFusion",
-    github: "https://github.com/IzhanRuaif/FestFusion",
-    mockupType: "campus",
+      "Explore reported incidents across Indian cities, filter by time and compare how K-Means and DBSCAN group hotspots on an interactive map.",
+    stack: ["Python", "FastAPI", "Folium", "XGBoost"],
+    github:
+      "https://github.com/IzhanRuaif/Crime-Vision-Real-Time-Crime-Prediction-and-Hotspot-Visualization-System",
   },
   {
-    id: 9,
+    name: "Adaptive Traffic Signals",
+    icon: TrafficCone,
+    categories: ["Frontend"],
+    tag: "Traffic simulation",
+    description:
+      "Run a four-way intersection with fixed or traffic-aware timing. Test how emergency vehicles get priority while other lanes wait for a green light.",
+    stack: ["React", "TypeScript", "Tailwind CSS"],
+    github: "https://github.com/IzhanRuaif/Smart-Real-Time-Adaptive-Traffic-Signal",
+  },
+  {
     name: "YOLOv8 Object Detection",
-    category: "security",
-    tag: "Computer Vision",
+    icon: ScanEye,
+    categories: ["AI"],
+    tag: "Computer vision",
     description:
-      "Real-time computer vision inference engine and model benchmarking suite built with YOLOv8 and OpenCV, featuring custom precision/recall evaluation pipelines.",
-    stack: ["Python", "YOLOv8", "OpenCV", "Deep Learning"],
-    link: "https://github.com/IzhanRuaif/YOLOv8-Object-Detection",
+      "Run four YOLOv8 models on the same image and compare bounding boxes, object counts and processing times side by side.",
+    stack: ["Python", "Streamlit", "YOLOv8", "OpenCV"],
     github: "https://github.com/IzhanRuaif/YOLOv8-Object-Detection",
-    mockupType: "vision",
   },
   {
-    id: 10,
-    name: "Glassify — 3D Virtual Try-On",
-    category: "fullstack",
-    tag: "Augmented Reality",
+    name: "Rainfall Prediction",
+    icon: CloudRain,
+    categories: ["AI"],
+    tag: "Weather forecasting",
     description:
-      "Real-time 3D eyewear virtual try-on application supporting 50+ frame models. Integrated OpenCV and Jeeliz face-tracking to enhance real-time frame accuracy by 25%.",
-    stack: ["React", "OpenCV", "Jeeliz VTO", "UI/UX"],
-    link: "https://github.com/IzhanRuaif/Glassify",
+      "Use Australian weather observations to predict rain the next day. Compare Random Forest, linear regression and Lasso in a Jupyter notebook.",
+    stack: ["Python", "pandas", "scikit-learn", "Jupyter"],
+    github: "https://github.com/IzhanRuaif/Rainfall-Prediction-Using-ML",
+  },
+  {
+    name: "Mindora",
+    icon: Brain,
+    categories: ["AI", "Full stack"],
+    tag: "Mental health support",
+    description:
+      "Sign in with Supabase, chat with a Gemini-powered assistant and return to past conversations through a saved history.",
+    stack: ["Flask", "Python", "Gemini", "Supabase"],
+    github: "https://github.com/IzhanRuaif/Mindora",
+  },
+  {
+    name: "ThreatSafe",
+    icon: ShieldCheck,
+    categories: ["Security"],
+    tag: "Ransomware detection",
+    description:
+      "Monitor folders for suspicious changes, review flagged activity and quarantine files from a central dashboard.",
+    stack: ["JavaScript", "File monitoring", "Quarantine"],
+    github: "https://github.com/IzhanRuaif/Ransomware",
+  },
+  {
+    name: "Wholesale Abaya Hijabs",
+    icon: ShoppingBag,
+    categories: ["Client", "Frontend"],
+    tag: "Internship work",
+    description:
+      "Built reusable storefront components for a wholesale fashion platform during my Infyzen internship. Connected product views to REST APIs.",
+    stack: ["React", "TypeScript", "Tailwind CSS", "REST APIs"],
+    site: "https://wholesaleabayahijabs.in/",
+  },
+  {
+    name: "Glassify",
+    icon: Glasses,
+    categories: ["Frontend"],
+    tag: "Virtual try-on",
+    description:
+      "Browse eyewear and try on 3D frames through a webcam. The Jeeliz widget tracks face movement to keep the glasses aligned.",
+    stack: ["JavaScript", "React", "Jeeliz", "Vite"],
     github: "https://github.com/IzhanRuaif/Glassify",
-    mockupType: "tryon",
   },
   {
-    id: 11,
-    name: "SportsFiesta — Tournament Manager",
-    category: "fullstack",
-    tag: "Full-Stack Portal",
+    name: "FestFusion",
+    icon: CalendarDays,
+    categories: ["Full stack"],
+    tag: "Campus events",
     description:
-      "Comprehensive sports championship manager handling fixture generation, live scoreboards, match rescheduling, team rosters, and automated tournament standings.",
-    stack: ["React.js", "Next.js", "Node.js", "MongoDB", "Java"],
-    link: "https://github.com/IzhanRuaif/SportsFiesta",
+      "Publish college events, manage registrations and collect feedback. Students can review schedules and track their participation.",
+    stack: ["React", "Express", "Node.js", "MongoDB"],
+    github: "https://github.com/IzhanRuaif/FestFusion",
+  },
+  {
+    name: "SportsFiesta",
+    icon: Trophy,
+    categories: ["Full stack"],
+    tag: "Tournament management",
+    description:
+      "Register corporate teams, submit scores as a judge and follow tournament standings as results come in.",
+    stack: ["React", "Express", "MongoDB", "Socket.IO"],
     github: "https://github.com/IzhanRuaif/SportsFiesta",
-    mockupType: "sports",
+  },
+  {
+    name: "Developer Portfolio",
+    icon: Code2,
+    categories: ["Frontend"],
+    tag: "This website",
+    description:
+      "Explore the code behind the interactive developer cabin, animated timeline and filterable project gallery on this site.",
+    stack: ["React", "TypeScript", "TanStack Router", "Framer Motion"],
+    github: "https://github.com/IzhanRuaif/izhan-portfolio",
   },
 ];
 
@@ -680,7 +745,7 @@ function CockpitHero() {
 function CockpitStats() {
   const stats = [
     { num: "4+", label: "Years Coding & Building" },
-    { num: "10+", label: "Projects Practiced & Deployed" },
+    { num: String(PROJECTS.length), label: "Projects Showcased" },
     { num: "#1 TN", label: "BitNBuild National Finalist" },
     { num: "Patented", label: "Healthcare Platform Creator" },
   ];
@@ -1001,152 +1066,123 @@ function CockpitTimeline() {
 
 /* ─────────── 8. PROJECTS SECTION ─────────── */
 function CockpitProjects() {
-  const [activeTab, setActiveTab] = useState("all");
+  const [activeTab, setActiveTab] = useState("Featured");
 
-  const tabs = [
-    { label: "All Projects", key: "all" },
-    { label: "Client & Production", key: "client" },
-    { label: "AI & Security", key: "security" },
-    { label: "Full-Stack Systems", key: "fullstack" },
-  ];
-
+  // The preloader delays mounting this section until after initial navigation.
+  useEffect(() => {
+    if (window.location.hash === "#projects") document.getElementById("projects")?.scrollIntoView();
+  }, []);
+  const tabs = ["Featured", "All", "AI", "Full stack", "Frontend", "Security", "Client"];
   const filtered =
-    activeTab === "all"
-      ? PROJECTS
-      : PROJECTS.filter((p) =>
-          Array.isArray(p.category)
-            ? p.category.includes(activeTab)
-            : p.category === activeTab
-        );
+    activeTab === "Featured"
+      ? PROJECTS.slice(0, 6)
+      : PROJECTS.filter((project) => activeTab === "All" || project.categories.includes(activeTab));
 
   return (
     <section id="projects" className="py-24 bg-[#0F0F0F] relative">
-      <div className="absolute top-1/3 right-10 w-96 h-96 bg-cyan-500/5 rounded-full blur-[140px] pointer-events-none" />
-
       <div className="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
-        <div className="flex items-center gap-2 mb-16">
-          <span className="w-8 h-[2px] bg-cyan-400 inline-block" />
-          <span className="font-mono text-xs text-cyan-400 tracking-widest uppercase font-bold">
-            04 / DISPATCHES
+        <div className="flex items-center gap-2 mb-6">
+          <span className="w-8 h-[2px] bg-cyan-400" />
+          <span className="font-mono text-xs text-cyan-400 tracking-widest font-bold">
+            04 / PROJECTS
           </span>
         </div>
-
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-16">
-          <div className="text-left">
-            <h3 className="text-3xl sm:text-4xl font-black text-white mb-3">Core Deliveries</h3>
-            <p className="text-stone-400 text-sm max-w-xl font-light">
-              Interactive client productions, patented architectures, and intelligent AI models.
-            </p>
-          </div>
-
-          {/* Filter Tabs */}
-          <div className="flex flex-wrap items-center gap-2 bg-[#0B0B0B] border border-white/5 p-1 rounded">
-            {tabs.map((tab) => (
-              <button
-                key={tab.key}
-                onClick={() => setActiveTab(tab.key)}
-                className={`px-4 py-2 font-mono text-[11px] font-bold uppercase tracking-wider transition-all duration-300 rounded-sm cursor-pointer ${
-                  activeTab === tab.key
-                    ? "bg-cyan-500 text-[#0A0A0A] shadow-[0_0_12px_#06B6D4]"
-                    : "text-stone-400 hover:text-white"
-                }`}
-              >
-                {tab.label}
-              </button>
-            ))}
-          </div>
+        <div className="flex items-baseline justify-between gap-4 mb-6">
+          <h3 className="text-3xl sm:text-4xl font-black text-white">Selected work</h3>
+          <span role="status" className="font-mono text-xs text-stone-400 shrink-0">
+            {filtered.length} of {PROJECTS.length}
+            <span className="sr-only"> projects shown</span>
+          </span>
         </div>
-
-        {/* Projects Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div role="group" aria-label="Filter projects" className="flex flex-wrap gap-2 mb-8">
+          {tabs.map((tab) => (
+            <button
+              key={tab}
+              type="button"
+              aria-pressed={tab === activeTab}
+              onClick={() => setActiveTab(tab)}
+              className="px-3 sm:px-4 py-3 font-mono text-xs font-bold rounded border border-white/10 text-stone-300 hover:border-cyan-400 aria-pressed:bg-cyan-400 aria-pressed:text-black cursor-pointer"
+            >
+              {tab === "All" ? "All projects" : tab}
+            </button>
+          ))}
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {filtered.map((project) => (
             <article
-              key={project.id}
-              className="bg-[#0B0B0B] rounded-sm overflow-hidden border border-white/5 hover:border-cyan-500/40 transition-all duration-500 flex flex-col justify-between group h-full shadow-[0_8px_30px_rgb(0,0,0,0.4)]"
+              key={project.name}
+              className="relative overflow-hidden bg-[#0B0B0B] rounded-lg border border-white/10 hover:border-cyan-500/50 transition-colors flex flex-col p-6 group"
             >
-              {/* Project Card Header Preview */}
-              <div className="h-48 bg-stone-900 border-b border-white/5 flex flex-col justify-center items-center p-6 relative overflow-hidden select-none">
-                <div className="absolute inset-0 digital-grid opacity-15" />
-                <div className="absolute inset-x-0 bottom-0 top-1/2 bg-gradient-to-t from-[#0B0B0B] to-transparent pointer-events-none" />
-
-                <div className="relative z-10 flex flex-col items-center text-center">
-                  <div className="w-12 h-12 rounded-full bg-cyan-950/60 border border-cyan-500/40 flex items-center justify-center text-cyan-400 mb-3 group-hover:scale-110 transition-transform">
-                    {project.mockupType === "medical" || project.mockupType === "vision" || project.mockupType === "ai-llm" ? (
-                      <Brain size={22} />
-                    ) : project.category === "security" || (Array.isArray(project.category) && project.category.includes("security")) ? (
-                      <Shield size={22} />
-                    ) : project.category === "client" ? (
-                      <Terminal size={22} />
-                    ) : (
-                      <Layers size={22} />
-                    )}
-                  </div>
-                  <span className="font-mono text-xs font-bold text-stone-300">{project.name}</span>
-                  <span className="text-[10px] font-mono text-cyan-400 mt-1 uppercase tracking-wider">{project.tag}</span>
-                </div>
+              <div
+                aria-hidden="true"
+                className="absolute inset-x-0 top-0 h-24 digital-grid opacity-20 pointer-events-none"
+              />
+              <div className="relative flex items-center gap-3 mb-5 text-cyan-400">
+                <span className="p-2.5 bg-cyan-950/60 border border-cyan-500/30 rounded-lg">
+                  <project.icon size={21} aria-hidden="true" />
+                </span>
+                <span className="font-mono text-[11px] uppercase tracking-wider font-semibold">
+                  {project.tag}
+                </span>
               </div>
-
-              {/* Card Body */}
-              <div className="p-6 md:p-8 flex-1 flex flex-col justify-between items-start text-left">
-                <div className="w-full">
-                  <div className="flex items-center gap-2 text-[10px] font-mono text-emerald-400 uppercase font-bold tracking-widest mb-3">
-                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping inline-block" />
-                    <span>DEPLOYED & VERIFIED</span>
-                  </div>
-
-                  <h4 className="text-2xl font-black text-white mb-3 tracking-tight group-hover:text-cyan-400 transition-colors">
-                    {project.name}
-                  </h4>
-
-                  <p className="text-xs sm:text-sm text-stone-400 font-light leading-relaxed mb-6 font-sans">
-                    {project.description}
-                  </p>
-                </div>
-
-                <div className="w-full">
-                  <div className="flex flex-wrap gap-1.5 mb-6">
-                    {project.stack.map((tech, i) => (
-                      <span
-                        key={i}
-                        className="px-2.5 py-1 rounded-sm bg-stone-900 border border-white/5 text-[10px] font-mono text-stone-400 font-semibold uppercase tracking-wider"
-                      >
-                        {tech}
-                      </span>
-                    ))}
-                  </div>
-
-                  <div className="flex items-center justify-between w-full pt-2 border-t border-white/5">
-                    <a
-                      href={project.link}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="flex items-center gap-1.5 text-xs font-mono font-bold tracking-widest text-cyan-400 hover:text-white transition-colors uppercase cursor-pointer"
-                    >
-                      <span>{project.github && project.link !== project.github ? "Live Demo" : "View Project"}</span>
-                      <ExternalLink size={13} className="text-cyan-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
-                    </a>
-
-                    {project.github && project.link !== project.github && (
-                      <a
-                        href={project.github}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="flex items-center gap-1.5 text-xs font-mono font-bold tracking-widest text-stone-400 hover:text-cyan-400 transition-colors uppercase cursor-pointer"
-                      >
-                        <Github size={13} />
-                        <span>Source</span>
-                      </a>
-                    )}
-                  </div>
-                </div>
+              <h4 className="text-2xl font-black text-white mb-3 tracking-tight">{project.name}</h4>
+              <p className="text-sm text-stone-300 leading-relaxed mb-6">{project.description}</p>
+              <ul className="mt-auto flex flex-wrap gap-1.5 mb-5" aria-label="Technologies">
+                {project.stack.map((tech) => (
+                  <li
+                    key={tech}
+                    className="px-2 py-1 rounded bg-stone-900 border border-white/5 text-[11px] font-mono text-stone-300"
+                  >
+                    {tech}
+                  </li>
+                ))}
+              </ul>
+              <div className="flex flex-wrap gap-4 justify-between border-t border-white/10 pt-4 text-xs font-mono font-bold">
+                {(project.demo || project.site) && (
+                  <a
+                    href={project.demo || project.site}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="flex items-center gap-2 text-cyan-400 hover:text-white"
+                  >
+                    {project.site ? "Visit site" : "Live demo"}
+                    <span className="sr-only"> for {project.name}</span>
+                    <ExternalLink size={14} />
+                  </a>
+                )}
+                {project.github && (
+                  <a
+                    href={project.github}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="flex items-center gap-2 text-stone-200 hover:text-cyan-400"
+                  >
+                    <Github size={15} /> GitHub
+                    <span className="sr-only"> for {project.name}</span>
+                  </a>
+                )}
               </div>
             </article>
           ))}
         </div>
+        {activeTab === "Featured" && (
+          <button
+            type="button"
+            onClick={() => setActiveTab("All")}
+            className="flex mx-auto items-center gap-2 mt-8 py-3 px-5 rounded border border-cyan-400/40 text-cyan-400 font-mono text-sm hover:bg-cyan-950 cursor-pointer"
+          >
+            Show all {PROJECTS.length} projects <ChevronDown size={16} />
+          </button>
+        )}
       </div>
 
       <div className="absolute bottom-0 left-0 w-full overflow-hidden leading-none z-10">
-        <svg viewBox="0 0 1200 120" preserveAspectRatio="none" className="relative block w-full h-[40px] md:h-[60px]" fill="#080808">
+        <svg
+          viewBox="0 0 1200 120"
+          preserveAspectRatio="none"
+          className="relative block w-full h-[40px] md:h-[60px]"
+          fill="#080808"
+        >
           <path d="M0,60 C150,110 350,110 500,60 C650,10 850,10 1200,60 L1200,120 L0,120 Z" />
         </svg>
       </div>
